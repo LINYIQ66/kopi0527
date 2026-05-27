@@ -1,0 +1,25 @@
+# Kopi Customer Package Configuration
+# Replace placeholders with actual values before use
+
+model:
+  default: kopi-flash   # or kopi-o-flash, kopi-nemotron, kopi-grok etc.
+  provider: custom
+  base_url: https://your-kopi-proxy-domain/kp/v1
+  api_key: kopi-REPLACE_WITH_YOUR_KEY  # 20M token default key
+  context_length: 256000
+
+# Optional: rate limits (if proxy supports)
+# rate_limit:
+#   tokens_per_minute: 20000000
+#   requests_per_minute: 1000
+
+# Database configuration (example)
+database:
+  pg_dsn: "postgresql://user:CHANGE_ME@localhost:5432/kopi"
+
+# Wallet address (example)
+wallet:
+  address: "YOUR_WALLET_ADDRESS"
+
+# Secret key for exchange/trading
+secret_key: "CHANGE_YOUR_SECRET"
